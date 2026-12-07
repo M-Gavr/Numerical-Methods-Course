@@ -15,7 +15,7 @@
 | 2 | [Блочное умножение матриц (параллельное, OpenMP)](./lab-02-parallel-block-matrix-multiplication) | C++17, OpenMP, Python (matplotlib) |
 | 3 | [Метод Гаусса](./lab-03-gauss) | C++17, Python (matplotlib) |
 | 4 | [СЛАУ с симметричными матрицами: LDLᵀ-разложение](./lab-04-symmetric-systems) | C++17, Python (matplotlib) |
-| 5 | Метод прогонки | — |
+| 5 | [Метод прогонки](./lab-05-tridiagonal) | C++17, Python (matplotlib) |
 | 6 | Классические итерационные методы решения СЛАУ | — |
 | 7 | Метод сопряжённых градиентов (CG) | — |
 | 8 | Предобусловливание | — |
