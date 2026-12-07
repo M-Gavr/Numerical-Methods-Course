@@ -13,7 +13,7 @@
 |---|---|---|
 | 1 | [Блочное умножение матриц (последовательное)](./lab-01-block-matrix-multiplication) | C++17, Python (matplotlib) |
 | 2 | [Блочное умножение матриц (параллельное, OpenMP)](./lab-02-parallel-block-matrix-multiplication) | C++17, OpenMP, Python (matplotlib) |
-| 3 | Метод Гаусса | — |
+| 3 | [Метод Гаусса](./lab-03-gauss) | C++17, Python (matplotlib) |
 | 4 | СЛАУ с симметричными матрицами | — |
 | 5 | Метод прогонки | — |
 | 6 | Классические итерационные методы решения СЛАУ | — |
