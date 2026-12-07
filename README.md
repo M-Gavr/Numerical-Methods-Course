@@ -17,7 +17,7 @@
 | 4 | [СЛАУ с симметричными матрицами: LDLᵀ-разложение](./lab-04-symmetric-systems) | C++17, Python (matplotlib) |
 | 5 | [Метод прогонки](./lab-05-tridiagonal) | C++17, Python (matplotlib) |
 | 6 | [Классические итерационные методы: Якоби, Гаусс–Зейдель, релаксация](./lab-06-classic-iterative) | C++17, Python (numpy, matplotlib) |
-| 7 | Метод сопряжённых градиентов (CG) | — |
+| 7 | [Метод сопряжённых градиентов (CG), OpenMP](./lab-07-conjugate-gradient) | C++17, OpenMP, Python (numpy, matplotlib) |
 | 8 | Предобусловливание | — |
 | 9 | Степенной метод | — |
 

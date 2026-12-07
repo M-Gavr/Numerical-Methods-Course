@@ -1,0 +1,6 @@
+lambda_1=1.049500e-03
+lambda_2=9.549021e+04
+lambda_n=1.061744e+05
+cond2=1.011667e+08
+cond2_without_lambda1=1.111888e+00
+share_in_[0.9e5,1.1e5]=0.9995
